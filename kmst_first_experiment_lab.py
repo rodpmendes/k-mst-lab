@@ -52,8 +52,37 @@ from mecuco import Mean_Curvatures
 # To avoid unnecessary warning messages
 warnings.simplefilter(action='ignore')
 
-# Build the KNN graph
 def build_KNN_Graph(dados, k):
+    n = dados.shape[0]
+
+    # Global Euclidean graph used to obtain a spanning backbone
+    complete_graph = sknn.kneighbors_graph(dados, n_neighbors=n - 1, mode="distance")
+
+    # Explicit union symmetrization
+    complete_graph = complete_graph.maximum(complete_graph.T)
+
+    complete_nx = nx.from_scipy_sparse_array(complete_graph, create_using=nx.Graph)
+
+    euclidean_mst = nx.minimum_spanning_tree(complete_nx, weight="weight")
+
+    # Local kNN graph
+    knn_graph = sknn.kneighbors_graph(dados, n_neighbors=k, mode="distance")
+
+    # Explicit union symmetrization
+    knn_graph = knn_graph.maximum(knn_graph.T)
+
+    G = nx.from_scipy_sparse_array(knn_graph, create_using=nx.Graph)
+
+    # Add the global MST as a connectivity backbone
+    G.add_edges_from(euclidean_mst.edges(data=True))
+
+    if not nx.is_connected(G):
+        raise RuntimeError("The augmented kNN graph is unexpectedly disconnected.")
+
+    return G
+
+# Build the KNN graph
+def build_KNN_Graph_first_version(dados, k):
     n = dados.shape[0]
     # Build a graph
     CompleteGraph = sknn.kneighbors_graph(dados, n_neighbors=n-1, mode='distance')
