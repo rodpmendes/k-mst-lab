@@ -52,7 +52,7 @@ from mecuco import Mean_Curvatures
 # To avoid unnecessary warning messages
 warnings.simplefilter(action='ignore')
 
-def build_KNN_Graph(dados, k):
+def build_KNN_Graph_explicit(dados, k):
     n = dados.shape[0]
 
     # Global Euclidean graph used to obtain a spanning backbone
@@ -79,6 +79,38 @@ def build_KNN_Graph(dados, k):
     if not nx.is_connected(G):
         raise RuntimeError("The augmented kNN graph is unexpectedly disconnected.")
 
+    return G
+
+# Build the KNN graph
+def build_KNN_Graph(dados, k):
+    n = dados.shape[0]
+    # Build a graph
+    CompleteGraph = sknn.kneighbors_graph(dados, n_neighbors=n-1, mode='distance')
+    # Adjacency matrix
+    W_K = CompleteGraph.toarray()
+    # NetworkX format
+    K_n = nx.from_numpy_array(W_K)
+    # MST
+    W_mst = nx.minimum_spanning_tree(K_n)
+    mst = [(u, v, d) for (u, v, d) in W_mst.edges(data=True)]
+    mst_edges = []
+    for edge in mst:
+        edge_tuple = (edge[0], edge[1], edge[2]['weight'])
+        mst_edges.append(edge_tuple)
+    # Create the k-NNG
+    knnGraph = sknn.kneighbors_graph(dados, n_neighbors=k, mode='distance')
+    # Adjacency matrix
+    W = knnGraph.toarray()
+    # NetworkX format
+    G = nx.from_numpy_array(W)
+    # To assure the k-NNG is connected we add te MST edges
+    G.add_weighted_edges_from(mst_edges)
+    # Convert to adjacency matrix
+    
+    # Defensive verification: the MST augmentation must guarantee connectivity
+    if not nx.is_connected(G):
+        raise RuntimeError("The MST-augmented kNN graph must be connected.")
+    
     return G
 
 # Build the KNN graph
