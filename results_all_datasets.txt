@@ -1,0 +1,1765 @@
+
+======================================================================
+Dataset 1/32: iris
+======================================================================
+N =  150
+M =  4
+C =  3
+K =  7
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0303
+
+Adjusted Rand index: 0.6465
+Adjusted mutual information: 0.6797
+FM: 0.7668
+V-measure: 0.6838
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0042
+
+Adjusted Rand index: 0.5638
+Adjusted mutual information: 0.7126
+FM: 0.7635
+V-measure: 0.7175
+
+K-MEANS
+----------
+Elapsed time: 1.0389
+
+Adjusted Rand index: 0.5742
+Adjusted mutual information: 0.6382
+FM: 0.7263
+V-measure: 0.6429
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.6886
+Adjusted mutual information: 0.7043
+FM: 0.7913
+V-measure: 0.7080
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.6886
+Adjusted mutual information: 0.7043
+FM: 0.7913
+V-measure: 0.7080
+Final WCSS: 148.365740
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 2/32: mfeat-karhunen
+======================================================================
+N =  2000
+M =  64
+C =  10
+K =  11
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.5548
+
+Adjusted Rand index: 0.6734
+Adjusted mutual information: 0.7978
+FM: 0.7164
+V-measure: 0.7996
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.4966
+
+Adjusted Rand index: 0.1006
+Adjusted mutual information: 0.4127
+FM: 0.3128
+V-measure: 0.4173
+
+K-MEANS
+----------
+Elapsed time: 1.7892
+
+Adjusted Rand index: 0.5177
+Adjusted mutual information: 0.6322
+FM: 0.5684
+V-measure: 0.6355
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.6641
+Adjusted mutual information: 0.7657
+FM: 0.6987
+V-measure: 0.7678
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.6641
+Adjusted mutual information: 0.7657
+FM: 0.6987
+V-measure: 0.7678
+Final WCSS: 98060.647861
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 3/32: mfeat-morphological
+======================================================================
+N =  2000
+M =  6
+C =  10
+K =  11
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.3508
+
+Adjusted Rand index: 0.4467
+Adjusted mutual information: 0.6203
+FM: 0.5132
+V-measure: 0.6238
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0679
+
+Adjusted Rand index: 0.3607
+Adjusted mutual information: 0.5867
+FM: 0.4863
+V-measure: 0.5897
+
+K-MEANS
+----------
+Elapsed time: 1.6956
+
+Adjusted Rand index: 0.4815
+Adjusted mutual information: 0.6424
+FM: 0.5449
+V-measure: 0.6457
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.5428
+Adjusted mutual information: 0.6716
+FM: 0.5956
+V-measure: 0.6746
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.5428
+Adjusted mutual information: 0.6716
+FM: 0.5956
+V-measure: 0.6746
+Final WCSS: 859.172448
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 4/32: mfeat-zernike
+======================================================================
+N =  2000
+M =  47
+C =  10
+K =  11
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.4135
+
+Adjusted Rand index: 0.4476
+Adjusted mutual information: 0.6297
+FM: 0.5285
+V-measure: 0.6332
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.3328
+
+Adjusted Rand index: 0.0796
+Adjusted mutual information: 0.2521
+FM: 0.3025
+V-measure: 0.2565
+
+K-MEANS
+----------
+Elapsed time: 1.7916
+
+Adjusted Rand index: 0.3410
+Adjusted mutual information: 0.4690
+FM: 0.4126
+V-measure: 0.4738
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.4856
+Adjusted mutual information: 0.6419
+FM: 0.5541
+V-measure: 0.6453
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.4856
+Adjusted mutual information: 0.6419
+FM: 0.5541
+V-measure: 0.6453
+Final WCSS: 52524.163372
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 5/32: energy-efficiency
+======================================================================
+N =  768
+M =  9
+C =  37
+K =  10
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.2250
+
+Adjusted Rand index: 0.1821
+Adjusted mutual information: 0.4232
+FM: 0.2184
+V-measure: 0.5451
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0216
+
+Adjusted Rand index: 0.1232
+Adjusted mutual information: 0.3799
+FM: 0.3136
+V-measure: 0.4042
+
+K-MEANS
+----------
+Elapsed time: 1.6952
+
+Adjusted Rand index: 0.1363
+Adjusted mutual information: 0.3666
+FM: 0.1725
+V-measure: 0.4993
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2561
+Adjusted mutual information: 0.5101
+FM: 0.2893
+V-measure: 0.6102
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2561
+Adjusted mutual information: 0.5101
+FM: 0.2893
+V-measure: 0.6102
+Final WCSS: 1223.834203
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 6/32: spectrometer
+======================================================================
+N =  531
+M =  101
+C =  48
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.2467
+
+Adjusted Rand index: 0.1587
+Adjusted mutual information: 0.3743
+FM: 0.2011
+V-measure: 0.5753
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0664
+
+Adjusted Rand index: 0.0062
+Adjusted mutual information: 0.0955
+FM: 0.1800
+V-measure: 0.1339
+
+K-MEANS
+----------
+Elapsed time: 1.6818
+
+Adjusted Rand index: 0.1834
+Adjusted mutual information: 0.3877
+FM: 0.2222
+V-measure: 0.5757
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2373
+Adjusted mutual information: 0.4231
+FM: 0.2729
+V-measure: 0.5835
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2373
+Adjusted mutual information: 0.4231
+FM: 0.2729
+V-measure: 0.5835
+Final WCSS: 6220.834355
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 7/32: arrhythmia
+======================================================================
+N =  452
+M =  279
+C =  13
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.1003
+
+Adjusted Rand index: 0.0437
+Adjusted mutual information: 0.1249
+FM: 0.2209
+V-measure: 0.1935
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.1226
+
+Adjusted Rand index: 0.0000
+Adjusted mutual information: 0.0000
+FM: 0.5685
+V-measure: 0.0000
+
+K-MEANS
+----------
+Elapsed time: 1.6202
+
+Adjusted Rand index: 0.0834
+Adjusted mutual information: 0.1624
+FM: 0.3032
+V-measure: 0.2200
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.1511
+Adjusted mutual information: 0.1675
+FM: 0.5059
+V-measure: 0.2229
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.1511
+Adjusted mutual information: 0.1675
+FM: 0.5059
+V-measure: 0.2229
+Final WCSS: 90630.968714
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 8/32: seeds
+======================================================================
+N =  210
+M =  7
+C =  3
+K =  8
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0269
+
+Adjusted Rand index: 0.7690
+Adjusted mutual information: 0.7316
+FM: 0.8456
+V-measure: 0.7340
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0056
+
+Adjusted Rand index: 0.2361
+Adjusted mutual information: 0.3539
+FM: 0.4986
+V-measure: 0.3597
+
+K-MEANS
+----------
+Elapsed time: 1.0181
+
+Adjusted Rand index: 0.7794
+Adjusted mutual information: 0.7322
+FM: 0.8523
+V-measure: 0.7346
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.7705
+Adjusted mutual information: 0.7410
+FM: 0.8466
+V-measure: 0.7433
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.7705
+Adjusted mutual information: 0.7410
+FM: 0.8466
+V-measure: 0.7433
+Final WCSS: 456.512188
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 9/32: Lung
+======================================================================
+N =  203
+M =  50
+C =  5
+K =  8
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0389
+
+Adjusted Rand index: 0.2481
+Adjusted mutual information: 0.4682
+FM: 0.5394
+V-measure: 0.4874
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0098
+
+Adjusted Rand index: 0.5686
+Adjusted mutual information: 0.6318
+FM: 0.8234
+V-measure: 0.6417
+
+K-MEANS
+----------
+Elapsed time: 1.0008
+
+Adjusted Rand index: 0.3111
+Adjusted mutual information: 0.5000
+FM: 0.5787
+V-measure: 0.5180
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2495
+Adjusted mutual information: 0.4707
+FM: 0.5396
+V-measure: 0.4899
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2495
+Adjusted mutual information: 0.4707
+FM: 0.5396
+V-measure: 0.4899
+Final WCSS: 1811.954784
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 10/32: soybean
+======================================================================
+N =  683
+M =  35
+C =  19
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.2145
+
+Adjusted Rand index: 0.3531
+Adjusted mutual information: 0.6769
+FM: 0.4309
+V-measure: 0.7083
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0460
+
+Adjusted Rand index: 0.0435
+Adjusted mutual information: 0.3024
+FM: 0.3008
+V-measure: 0.3446
+
+K-MEANS
+----------
+Elapsed time: 1.4414
+
+Adjusted Rand index: 0.4197
+Adjusted mutual information: 0.6646
+FM: 0.4680
+V-measure: 0.6962
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.4595
+Adjusted mutual information: 0.7183
+FM: 0.5056
+V-measure: 0.7451
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.4595
+Adjusted mutual information: 0.7183
+FM: 0.5056
+V-measure: 0.7451
+Final WCSS: 5549.002810
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 11/32: user-knowledge
+======================================================================
+N =  403
+M =  5
+C =  5
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0574
+
+Adjusted Rand index: 0.1369
+Adjusted mutual information: 0.2311
+FM: 0.3363
+V-measure: 0.2415
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0097
+
+Adjusted Rand index: 0.0000
+Adjusted mutual information: 0.0000
+FM: 0.5139
+V-measure: 0.0000
+
+K-MEANS
+----------
+Elapsed time: 1.3126
+
+Adjusted Rand index: 0.1211
+Adjusted mutual information: 0.2032
+FM: 0.3288
+V-measure: 0.2141
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2649
+Adjusted mutual information: 0.3526
+FM: 0.4469
+V-measure: 0.3616
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2649
+Adjusted mutual information: 0.3526
+FM: 0.4469
+V-measure: 0.3616
+Final WCSS: 1317.893129
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 12/32: steel-plates-fault
+======================================================================
+N =  1941
+M =  27
+C =  7
+K =  11
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.2178
+
+Adjusted Rand index: 0.1360
+Adjusted mutual information: 0.2987
+FM: 0.3817
+V-measure: 0.3034
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.1722
+
+Adjusted Rand index: 0.1155
+Adjusted mutual information: 0.2713
+FM: 0.3255
+V-measure: 0.2779
+
+K-MEANS
+----------
+Elapsed time: 1.4240
+
+Adjusted Rand index: 0.2037
+Adjusted mutual information: 0.3109
+FM: 0.3605
+V-measure: 0.3146
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.1685
+Adjusted mutual information: 0.3350
+FM: 0.3687
+V-measure: 0.3387
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.1685
+Adjusted mutual information: 0.3350
+FM: 0.3687
+V-measure: 0.3387
+Final WCSS: 27572.818989
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 13/32: zoo
+======================================================================
+N =  101
+M =  16
+C =  7
+K =  7
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0358
+
+Adjusted Rand index: 0.5134
+Adjusted mutual information: 0.7134
+FM: 0.6179
+V-measure: 0.7467
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0020
+
+Adjusted Rand index: 0.7424
+Adjusted mutual information: 0.7694
+FM: 0.8118
+V-measure: 0.7855
+
+K-MEANS
+----------
+Elapsed time: 0.9805
+
+Adjusted Rand index: 0.6547
+Adjusted mutual information: 0.7276
+FM: 0.7313
+V-measure: 0.7590
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.8012
+Adjusted mutual information: 0.7939
+FM: 0.8463
+V-measure: 0.8181
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.8012
+Adjusted mutual information: 0.7939
+FM: 0.8463
+V-measure: 0.8181
+Final WCSS: 565.913670
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 14/32: GLI
+======================================================================
+N =  85
+M =  80
+C =  2
+K =  6
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0208
+
+Adjusted Rand index: 0.1793
+Adjusted mutual information: 0.2557
+FM: 0.6190
+V-measure: 0.2626
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0041
+
+Adjusted Rand index: 0.0265
+Adjusted mutual information: 0.0035
+FM: 0.4831
+V-measure: 0.0188
+
+K-MEANS
+----------
+Elapsed time: 1.0418
+
+Adjusted Rand index: 0.1541
+Adjusted mutual information: 0.2326
+FM: 0.6100
+V-measure: 0.2397
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.1793
+Adjusted mutual information: 0.2557
+FM: 0.6190
+V-measure: 0.2626
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.1793
+Adjusted mutual information: 0.2557
+FM: 0.6190
+V-measure: 0.2626
+Final WCSS: 4242.873047
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 15/32: SRBCT
+======================================================================
+N =  83
+M =  80
+C =  4
+K =  6
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0260
+
+Adjusted Rand index: 0.3077
+Adjusted mutual information: 0.4343
+FM: 0.4909
+V-measure: 0.4593
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0059
+
+Adjusted Rand index: 0.1611
+Adjusted mutual information: 0.2536
+FM: 0.4455
+V-measure: 0.2790
+
+K-MEANS
+----------
+Elapsed time: 0.9527
+
+Adjusted Rand index: 0.3501
+Adjusted mutual information: 0.4623
+FM: 0.5229
+V-measure: 0.4861
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.7203
+Adjusted mutual information: 0.7775
+FM: 0.7932
+V-measure: 0.7872
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.7203
+Adjusted mutual information: 0.7775
+FM: 0.7932
+V-measure: 0.7872
+Final WCSS: 2749.343491
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 16/32: AP_Breast_Kidney
+======================================================================
+N =  604
+M =  100
+C =  2
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0824
+
+Adjusted Rand index: 0.8470
+Adjusted mutual information: 0.7622
+FM: 0.9254
+V-measure: 0.7625
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0607
+
+Adjusted Rand index: 0.8041
+Adjusted mutual information: 0.7073
+FM: 0.9023
+V-measure: 0.7080
+
+K-MEANS
+----------
+Elapsed time: 1.1551
+
+Adjusted Rand index: 0.8470
+Adjusted mutual information: 0.7622
+FM: 0.9254
+V-measure: 0.7625
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.8470
+Adjusted mutual information: 0.7622
+FM: 0.9254
+V-measure: 0.7625
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.8470
+Adjusted mutual information: 0.7622
+FM: 0.9254
+V-measure: 0.7625
+Final WCSS: 26269.032227
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 17/32: AP_Uterus_Kidney
+======================================================================
+N =  384
+M =  100
+C =  2
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0498
+
+Adjusted Rand index: 0.6652
+Adjusted mutual information: 0.5532
+FM: 0.8483
+V-measure: 0.5541
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0324
+
+Adjusted Rand index: 0.7201
+Adjusted mutual information: 0.6326
+FM: 0.8697
+V-measure: 0.6340
+
+K-MEANS
+----------
+Elapsed time: 1.1080
+
+Adjusted Rand index: 0.3657
+Adjusted mutual information: 0.3359
+FM: 0.7255
+V-measure: 0.3373
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.4086
+Adjusted mutual information: 0.3686
+FM: 0.7232
+V-measure: 0.3699
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.4086
+Adjusted mutual information: 0.3686
+FM: 0.7232
+V-measure: 0.3699
+Final WCSS: 23364.964844
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 18/32: AP_Omentum_Kidney
+======================================================================
+N =  337
+M =  100
+C =  2
+K =  8
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0423
+
+Adjusted Rand index: 0.8054
+Adjusted mutual information: 0.6854
+FM: 0.9284
+V-measure: 0.6862
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0255
+
+Adjusted Rand index: -0.0594
+Adjusted mutual information: 0.0343
+FM: 0.7472
+V-measure: 0.0383
+
+K-MEANS
+----------
+Elapsed time: 1.1481
+
+Adjusted Rand index: 0.1562
+Adjusted mutual information: 0.2336
+FM: 0.6612
+V-measure: 0.2357
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.1683
+Adjusted mutual information: 0.2514
+FM: 0.6419
+V-measure: 0.2532
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.1683
+Adjusted mutual information: 0.2514
+FM: 0.6419
+V-measure: 0.2532
+Final WCSS: 19802.972656
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 19/32: AP_Colon_Kidney
+======================================================================
+N =  546
+M =  100
+C =  2
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0809
+
+Adjusted Rand index: 0.8654
+Adjusted mutual information: 0.7869
+FM: 0.9329
+V-measure: 0.7872
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0492
+
+Adjusted Rand index: 0.8115
+Adjusted mutual information: 0.7252
+FM: 0.9036
+V-measure: 0.7259
+
+K-MEANS
+----------
+Elapsed time: 1.1380
+
+Adjusted Rand index: 0.8654
+Adjusted mutual information: 0.7869
+FM: 0.9329
+V-measure: 0.7872
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.8654
+Adjusted mutual information: 0.7869
+FM: 0.9329
+V-measure: 0.7872
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.8654
+Adjusted mutual information: 0.7869
+FM: 0.9329
+V-measure: 0.7872
+Final WCSS: 28245.114258
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 20/32: AP_Colon_Prostate
+======================================================================
+N =  355
+M =  100
+C =  2
+K =  8
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0437
+
+Adjusted Rand index: 0.9352
+Adjusted mutual information: 0.8561
+FM: 0.9798
+V-measure: 0.8566
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0320
+
+Adjusted Rand index: 0.9352
+Adjusted mutual information: 0.8561
+FM: 0.9798
+V-measure: 0.8566
+
+K-MEANS
+----------
+Elapsed time: 1.0802
+
+Adjusted Rand index: 0.5301
+Adjusted mutual information: 0.5521
+FM: 0.8125
+V-measure: 0.5532
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.9352
+Adjusted mutual information: 0.8561
+FM: 0.9798
+V-measure: 0.8566
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.9352
+Adjusted mutual information: 0.8561
+FM: 0.9798
+V-measure: 0.8566
+Final WCSS: 17269.596069
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 21/32: AP_Prostate_Kidney
+======================================================================
+N =  329
+M =  100
+C =  2
+K =  8
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0410
+
+Adjusted Rand index: 0.7396
+Adjusted mutual information: 0.6122
+FM: 0.9074
+V-measure: 0.6133
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0230
+
+Adjusted Rand index: 0.7907
+Adjusted mutual information: 0.7636
+FM: 0.9240
+V-measure: 0.7648
+
+K-MEANS
+----------
+Elapsed time: 1.0756
+
+Adjusted Rand index: 0.6009
+Adjusted mutual information: 0.5701
+FM: 0.8745
+V-measure: 0.5715
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.9588
+Adjusted mutual information: 0.9136
+FM: 0.9866
+V-measure: 0.9139
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.9588
+Adjusted mutual information: 0.9136
+FM: 0.9866
+V-measure: 0.9139
+Final WCSS: 19394.136169
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 22/32: satimage
+======================================================================
+N =  3215
+M =  36
+C =  6
+K =  12
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.5257
+
+Adjusted Rand index: 0.4787
+Adjusted mutual information: 0.6179
+FM: 0.5784
+V-measure: 0.6187
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.4515
+
+Adjusted Rand index: 0.0890
+Adjusted mutual information: 0.2537
+FM: 0.4645
+V-measure: 0.2548
+
+K-MEANS
+----------
+Elapsed time: 1.6794
+
+Adjusted Rand index: 0.5098
+Adjusted mutual information: 0.6019
+FM: 0.6019
+V-measure: 0.6028
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.5464
+Adjusted mutual information: 0.6149
+FM: 0.6315
+V-measure: 0.6158
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.5464
+Adjusted mutual information: 0.6149
+FM: 0.6315
+V-measure: 0.6158
+Final WCSS: 29172.450942
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 23/32: letter
+======================================================================
+N =  5000
+M =  16
+C =  26
+K =  12
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 3.7251
+
+Adjusted Rand index: 0.0397
+Adjusted mutual information: 0.3987
+FM: 0.1989
+V-measure: 0.4157
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.7960
+
+Adjusted Rand index: 0.0115
+Adjusted mutual information: 0.3166
+FM: 0.1573
+V-measure: 0.3537
+
+K-MEANS
+----------
+Elapsed time: 4.3459
+
+Adjusted Rand index: 0.1432
+Adjusted mutual information: 0.3596
+FM: 0.1790
+V-measure: 0.3726
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2250
+Adjusted mutual information: 0.4652
+FM: 0.2628
+V-measure: 0.4764
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2250
+Adjusted mutual information: 0.4652
+FM: 0.2628
+V-measure: 0.4764
+Final WCSS: 38441.857295
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 24/32: page-blocks
+======================================================================
+N =  5473
+M =  10
+C =  5
+K =  12
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 4.7132
+
+Adjusted Rand index: 0.1411
+Adjusted mutual information: 0.2296
+FM: 0.6503
+V-measure: 0.2312
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.6899
+
+Adjusted Rand index: 0.1468
+Adjusted mutual information: 0.1809
+FM: 0.6652
+V-measure: 0.1870
+
+K-MEANS
+----------
+Elapsed time: 2.1702
+
+Adjusted Rand index: 0.0830
+Adjusted mutual information: 0.1333
+FM: 0.5990
+V-measure: 0.1349
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.2714
+Adjusted mutual information: 0.2689
+FM: 0.7871
+V-measure: 0.2704
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.2714
+Adjusted mutual information: 0.2689
+FM: 0.7871
+V-measure: 0.2704
+Final WCSS: 26162.926797
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 25/32: coil-20
+======================================================================
+N =  1440
+M =  100
+C =  20
+K =  10
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.3073
+
+Adjusted Rand index: 0.3381
+Adjusted mutual information: 0.7122
+FM: 0.4301
+V-measure: 0.7268
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.1597
+
+Adjusted Rand index: 0.4745
+Adjusted mutual information: 0.8335
+FM: 0.5648
+V-measure: 0.8414
+
+K-MEANS
+----------
+Elapsed time: 1.8019
+
+Adjusted Rand index: 0.6270
+Adjusted mutual information: 0.8303
+FM: 0.6565
+V-measure: 0.8384
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.7595
+Adjusted mutual information: 0.8696
+FM: 0.7719
+V-measure: 0.8755
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.7595
+Adjusted mutual information: 0.8696
+FM: 0.7719
+V-measure: 0.8755
+Final WCSS: 4185.015236
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 26/32: cnae-9
+======================================================================
+N =  1080
+M =  100
+C =  9
+K =  10
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.2491
+
+Adjusted Rand index: 0.4237
+Adjusted mutual information: 0.5843
+FM: 0.5068
+V-measure: 0.5904
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.1470
+
+Adjusted Rand index: 0.0443
+Adjusted mutual information: 0.2179
+FM: 0.3568
+V-measure: 0.2202
+
+K-MEANS
+----------
+Elapsed time: 1.5638
+
+Adjusted Rand index: 0.4777
+Adjusted mutual information: 0.6164
+FM: 0.5492
+V-measure: 0.6219
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.5296
+Adjusted mutual information: 0.6562
+FM: 0.5887
+V-measure: 0.6610
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.5296
+Adjusted mutual information: 0.6562
+FM: 0.5887
+V-measure: 0.6610
+Final WCSS: 14427.835419
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 27/32: 11_Tumors
+======================================================================
+N =  174
+M =  12533
+C =  11
+K =  7
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.0869
+
+Adjusted Rand index: 0.3282
+Adjusted mutual information: 0.5174
+FM: 0.4014
+V-measure: 0.5871
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.8320
+
+Adjusted Rand index: 0.0000
+Adjusted mutual information: 0.0000
+FM: 0.3282
+V-measure: 0.0000
+
+K-MEANS
+----------
+Elapsed time: 8.0599
+
+Adjusted Rand index: 0.3013
+Adjusted mutual information: 0.4256
+FM: 0.3989
+V-measure: 0.5019
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.3324
+Adjusted mutual information: 0.4871
+FM: 0.4457
+V-measure: 0.5544
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.3324
+Adjusted mutual information: 0.4871
+FM: 0.4457
+V-measure: 0.5544
+Final WCSS: 1549794.287762
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 28/32: UMIST_Faces_Cropped
+======================================================================
+N =  575
+M =  50
+C =  20
+K =  9
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.1946
+
+Adjusted Rand index: 0.4521
+Adjusted mutual information: 0.7243
+FM: 0.4880
+V-measure: 0.7584
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.0312
+
+Adjusted Rand index: 0.3819
+Adjusted mutual information: 0.6787
+FM: 0.4689
+V-measure: 0.7101
+
+K-MEANS
+----------
+Elapsed time: 1.4031
+
+Adjusted Rand index: 0.4370
+Adjusted mutual information: 0.6882
+FM: 0.4729
+V-measure: 0.7265
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.4247
+Adjusted mutual information: 0.6973
+FM: 0.4584
+V-measure: 0.7347
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.4247
+Adjusted mutual information: 0.6973
+FM: 0.4584
+V-measure: 0.7347
+Final WCSS: 1063.537279
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 29/32: tr41.wc
+======================================================================
+N =  878
+M =  100
+C =  10
+K =  10
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.1989
+
+Adjusted Rand index: 0.3096
+Adjusted mutual information: 0.4997
+FM: 0.4277
+V-measure: 0.5123
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.1107
+
+Adjusted Rand index: 0.2134
+Adjusted mutual information: 0.3572
+FM: 0.3757
+V-measure: 0.3708
+
+K-MEANS
+----------
+Elapsed time: 1.3773
+
+Adjusted Rand index: 0.3206
+Adjusted mutual information: 0.4919
+FM: 0.4322
+V-measure: 0.5043
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.3274
+Adjusted mutual information: 0.4858
+FM: 0.4362
+V-measure: 0.4984
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.3274
+Adjusted mutual information: 0.4858
+FM: 0.4362
+V-measure: 0.4984
+Final WCSS: 8451.550485
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 30/32: artificial-characters
+======================================================================
+N =  5109
+M =  7
+C =  10
+K =  12
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 1.1372
+
+Adjusted Rand index: 0.0853
+Adjusted mutual information: 0.2405
+FM: 0.2006
+V-measure: 0.2433
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 0.3026
+
+Adjusted Rand index: 0.0545
+Adjusted mutual information: 0.2653
+FM: 0.1900
+V-measure: 0.2757
+
+K-MEANS
+----------
+Elapsed time: 2.2871
+
+Adjusted Rand index: 0.0639
+Adjusted mutual information: 0.1589
+FM: 0.1668
+V-measure: 0.1619
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.1019
+Adjusted mutual information: 0.2690
+FM: 0.2022
+V-measure: 0.2716
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.1019
+Adjusted mutual information: 0.2690
+FM: 0.2022
+V-measure: 0.2716
+Final WCSS: 16458.427212
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 31/32: semeion
+======================================================================
+N =  1593
+M =  256
+C =  10
+K =  11
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 0.4552
+
+Adjusted Rand index: 0.4556
+Adjusted mutual information: 0.6426
+FM: 0.5252
+V-measure: 0.6468
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 1.0595
+
+Adjusted Rand index: 0.0760
+Adjusted mutual information: 0.3232
+FM: 0.3094
+V-measure: 0.3293
+
+K-MEANS
+----------
+Elapsed time: 2.9250
+
+Adjusted Rand index: 0.3835
+Adjusted mutual information: 0.5199
+FM: 0.4475
+V-measure: 0.5254
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.4596
+Adjusted mutual information: 0.6327
+FM: 0.5292
+V-measure: 0.6370
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.4596
+Adjusted mutual information: 0.6327
+FM: 0.5292
+V-measure: 0.6370
+Final WCSS: 332277.295891
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+Dataset 32/32: texture
+======================================================================
+N =  5500
+M =  40
+C =  11
+K =  12
+
+
+Spectral Clustering
+---------------------
+Elapsed time: 2.2135
+
+Adjusted Rand index: 0.5761
+Adjusted mutual information: 0.7797
+FM: 0.6327
+V-measure: 0.7805
+
+
+HDBSCAN Clustering
+---------------------
+Elapsed time: 1.3745
+
+Adjusted Rand index: 0.1547
+Adjusted mutual information: 0.4858
+FM: 0.3735
+V-measure: 0.4868
+
+K-MEANS
+----------
+Elapsed time: 5.4002
+
+Adjusted Rand index: 0.4434
+Adjusted mutual information: 0.6132
+FM: 0.5021
+V-measure: 0.6147
+
+k-MST indices using CH maximization
+---------------------------------------
+Adjusted Rand index: 0.5307
+Adjusted mutual information: 0.7108
+FM: 0.5901
+V-measure: 0.7119
+
+k-MST indices using WCSS minimization
+-------------------------------------
+Adjusted Rand index: 0.5307
+Adjusted mutual information: 0.7108
+FM: 0.5901
+V-measure: 0.7119
+Final WCSS: 37191.982282
+
+Agreement between CH and WCSS partitions (ARI): 1.000000
+Same partition up to label permutation: True
+
+======================================================================
+EXECUÇÃO DE TODAS AS BASES FINALIZADA
+======================================================================
+Saída completa gravada em: results_all_datasets.txt
